@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter_riverpod_starter/src/features/auth/data/auth_repository.dart';
+import 'package:my_first_app/src/features/auth/data/auth_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class FakeAuthRepository extends Fake implements AuthRepository {

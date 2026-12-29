@@ -2,7 +2,7 @@
     <!-- The template gives this to debug builds only; a release build needs it too. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="Flutter Riverpod Starter"
+        android:label="My First App"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

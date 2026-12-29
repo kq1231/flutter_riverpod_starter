@@ -1,5 +1,5 @@
-import 'package:flutter_riverpod_starter/src/exceptions/app_exception.dart';
-import 'package:flutter_riverpod_starter/src/features/tasks/data/tasks_repository.dart';
+import 'package:my_first_app/src/exceptions/app_exception.dart';
+import 'package:my_first_app/src/features/tasks/data/tasks_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

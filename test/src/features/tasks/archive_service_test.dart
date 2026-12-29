@@ -1,6 +1,6 @@
-import 'package:flutter_riverpod_starter/src/features/tasks/application/archive_service.dart';
-import 'package:flutter_riverpod_starter/src/features/tasks/data/archive_repository.dart';
-import 'package:flutter_riverpod_starter/src/features/tasks/domain/task.dart';
+import 'package:my_first_app/src/features/tasks/application/archive_service.dart';
+import 'package:my_first_app/src/features/tasks/data/archive_repository.dart';
+import 'package:my_first_app/src/features/tasks/domain/task.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../support/fake_tasks_repository.dart';

@@ -1,4 +1,4 @@
-package com.example.flutter_riverpod_starter
+package com.karachi.my_first_app
 
 import io.flutter.embedding.android.FlutterActivity
 

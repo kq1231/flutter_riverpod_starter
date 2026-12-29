@@ -1,4 +1,4 @@
-# Flutter Riverpod Starter
+# My First App
 
 A small Flutter app to start new ones from, and the skills that teach AI coding tools to build on it the same way. Both follow [Code with Andrea's Riverpod architecture](https://codewithandrea.com/articles/flutter-app-architecture-riverpod-introduction/), with Riverpod Generator and GoRouter.
 
@@ -9,7 +9,7 @@ The app is a task list kept in memory, so it runs without a backend. It has one 
 You need Flutter 3.50 or newer. An Android release build also needs Java 21, which Android Studio brings along.
 
 ```bash
-git clone https://github.com/kq1231/flutter_riverpod_starter my_app
+git clone https://github.com/kq1231/my_first_app my_app
 cd my_app
 dart tool/rename.dart com.example.my_app "My App"
 flutter pub get

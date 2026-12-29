@@ -1,4 +1,4 @@
-import 'package:flutter_riverpod_starter/src/features/tasks/domain/task.dart';
+import 'package:my_first_app/src/features/tasks/domain/task.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_starter/src/features/tasks/data/tasks_repository.dart';
-import 'package:flutter_riverpod_starter/src/features/tasks/domain/task.dart';
-import 'package:flutter_riverpod_starter/src/features/tasks/presentation/task/task_controller.dart';
+import 'package:my_first_app/src/features/tasks/data/tasks_repository.dart';
+import 'package:my_first_app/src/features/tasks/domain/task.dart';
+import 'package:my_first_app/src/features/tasks/presentation/task/task_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../support/fake_tasks_repository.dart';

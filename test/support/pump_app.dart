@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart';
-import 'package:flutter_riverpod_starter/src/app.dart';
-import 'package:flutter_riverpod_starter/src/app_startup/app_startup.dart';
-import 'package:flutter_riverpod_starter/src/features/auth/data/auth_repository.dart';
+import 'package:my_first_app/src/app.dart';
+import 'package:my_first_app/src/app_startup/app_startup.dart';
+import 'package:my_first_app/src/features/auth/data/auth_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'fake_auth_repository.dart';
