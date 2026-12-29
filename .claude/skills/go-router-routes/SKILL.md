@@ -60,7 +60,13 @@ The redirect runs on navigation only, so tell the router when the session change
   });
 ```
 
-`currentUserId` is a getter on the auth repository, and `currentUserIdProvider` watches its stream of changes.
+`currentUserId` is a getter on the auth repository. `currentUserIdProvider` is a stream of its changes, `keepAlive` because the router is:
+
+```dart
+@Riverpod(keepAlive: true)
+Stream<String?> currentUserId(Ref ref) =>
+    ref.watch(authRepositoryProvider).watchUserId();
+```
 
 ## Bottom tabs
 
