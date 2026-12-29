@@ -45,7 +45,7 @@ where `pump` hands the fakes to the helper in `test/support/pump_app.dart`:
   );
 ```
 
-For each screen test at least: the main path, one refused change, one failed read. A new feature that the app shows at start, or reads on every screen, needs its fake in every `pumpApp` call.
+For each screen test at least: the main path, one refused change, one failed read. When every screen depends on a new repository, as with sign-in, add its fake to the overrides inside `pumpApp` (signed in by default), so that the older tests keep running.
 
 ## Mistakes
 

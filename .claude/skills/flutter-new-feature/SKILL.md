@@ -7,7 +7,7 @@ description: Use when adding a feature, a screen with its own data, or a new kin
 
 Work from the inside out, so that each step compiles on the one before it. `lib/src/features/tasks/` is the example to copy from. Each step names the skill with its rules.
 
-1. **Domain** `domain/<thing>.dart`: an immutable class with `const` constructor, and `fromJson`, `toJson`, `copyWith` only where something calls them. Rules such as `titleError` go here. (flutter-project-structure)
+1. **Domain** `domain/<thing>.dart`: an immutable class with `const` constructor, and `fromJson`, `toJson`, `copyWith` only where something calls them. Rules such as `titleError` go here. Skip this step when the feature has neither a model nor a rule. (flutter-project-structure)
 2. **Data** `data/<things>_repository.dart`: the repository class, its `keepAlive` provider, then one function provider per read. (riverpod-providers)
 3. **Generate**: `dart run build_runner build`. Until this has run, every `part` line and `_$` class is an error.
 4. **Application**: only if a change needs two repositories. (flutter-project-structure)

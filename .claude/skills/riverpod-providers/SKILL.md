@@ -30,6 +30,7 @@ The file imports `package:riverpod_annotation/riverpod_annotation.dart`. After a
 | data for a screen | `@riverpod` function returning a `Future` | loads on first watch, dropped when no screen uses it |
 | live data | `@riverpod` function returning a `Stream` | the newest value |
 | data by id or filter | more parameters after `ref` | `taskProvider(id)`, one per argument |
+| any of these, used by a `keepAlive` provider | `@Riverpod(keepAlive: true)` | both live equally long; the analyzer warns otherwise |
 | something the user does | `@riverpod` class | a controller, see riverpod-controllers |
 
 Names: `task` becomes `taskProvider`, `TaskController` becomes `taskControllerProvider`.
